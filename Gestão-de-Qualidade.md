@@ -1,1 +1,2 @@
-teste
+
+A qualidade de software é um segmento dos fundamentos da engenharia de software que é determinada assegurar a qualidade do software através da definição e normatização de processos de desenvolvimento. Com isso o gerenciamento de qualidade de software visa garantir que o software tenha um pequeno número de defeitos e que se adeque aos padrões de manutenibilidade, confiabilidade, portabilidade, ect. em vigor. Inclui a definição de padrões para produtos e processos e o estabelecimento de processos para verificar se tais padrões foram seguidos. 
