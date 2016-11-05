@@ -42,7 +42,7 @@ Para o levantamento de requisitos vamos utilizar histórias de usuário. Uma his
 
 Para exemplificar o domínio do problema, vamos utilizar o diagrama de classes. No diagrama abaixo podemos verificar as principais entidades e relacionamentos da plataforma Codinplay. 
 
-![](http://image.prntscr.com/image/0d85c5daef364fd5a218a801912c7eb0.png)
+![](https://4.bp.blogspot.com/--DYa4b0NygQ/WB4UWLv61NI/AAAAAAAAAXo/Gg9pFsgfHvE8VVJETeY5K3ocpHhKRZGbwCLcB/s1600/Diagrama%2BProblema%2BCardinalidade.png)
 
 ## Rastreabilidade de requisitos
 
