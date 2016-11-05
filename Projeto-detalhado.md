@@ -2,7 +2,7 @@
 
 ## Exemplificação da Solução
 
-![](https://1.bp.blogspot.com/-LYWFJmATsC4/V_Agi5rj98I/AAAAAAAAAWg/vqe09d0VgsQQqV3yc9pMe8Gwp3VmfpFbACLcB/s1600/Class%2BDiagram0484874884.png)
+![](https://1.bp.blogspot.com/-nVc_iMBkV9U/WB4UWIGiMlI/AAAAAAAAAXk/KrJIGM31XLgeavfvO8IZrxpVKsXS_0FNgCLcB/s1600/Diagrama%2Bde%2BSolucao%2BCardinalidade.png)
 
 ## Personas
 
