@@ -12,7 +12,6 @@ O funcionamento do BDD a equipe de desenvolvedores trabalha juntamente com os us
 
 ###Utilizando o Cucumber
 
-
 Seguimos os passos do Cucumber que são:
 
 1. Descreva um comportamento em um texto simples;
@@ -21,7 +20,11 @@ Seguimos os passos do Cucumber que são:
 4. Escreva o código para fazer os passos passar;
 5. Se necessário, refatorar o código ou o comportamento descrito;
 
+O exemplo do desenvolvimento de testes de uma funcionalidade utilizando o framework Cucumber em Java e a técnica BDD.
 
+BLA BLA
+BLA BLA
+BLA BLA
 
 
 
