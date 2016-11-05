@@ -10,6 +10,21 @@ O funcionamento do BDD a equipe de desenvolvedores trabalha juntamente com os us
 
 ![](https://1.bp.blogspot.com/-6rXR4G4kLLc/WB5TuZTY5FI/AAAAAAAAAX4/ZwFzv5-XI40ifscJ5A2JippvtubSYpFNACLcB/s1600/processoqualidade.png)
 
+###Utilizando o Cucumber
+
+
+Seguimos os passos do Cucumber que são:
+
+1. Descreva um comportamento em um texto simples;
+2. Escreva uma definição dos passos na linguagem Java;
+3. Execute e veja os passos falhar;
+4. Escreva o código para fazer os passos passar;
+5. Se necessário, refatorar o código ou o comportamento descrito;
+
+
+
+
+
 Assim, com a definição do processo de gerenciamento de qualidade estamos atingindo os seguintes resultados esperados pela gerência de qualidade da MPS-BR. Que tem como o propósito do processo Garantia da Qualidade é assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos.
 * GQA 1. A aderência dos produtos de trabalho aos padrões, procedimentos e requisitos aplicáveis é avaliada objetivamente, antes dos produtos serem entregues e em marcos predefinidos ao longo do ciclo de vida do projeto;
 * GQA 2. A aderência dos processos executados às descrições de processo, padrões e procedimentos é avaliada objetivamente;
