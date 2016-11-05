@@ -3,6 +3,8 @@ A qualidade de software é um segmento dos fundamentos da engenharia de software
 
 ## Gerenciamento de qualidade
 
+###Desenvolvimento orientado a comportamento (BDD) com Cucumber
+
 Assim, com a definição do processo de gerenciamento de qualidade estamos atingindo os seguintes resultados esperados pela gerência de qualidade da MPS-BR. Que tem como o propósito do processo Garantia da Qualidade é assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos.
 * GQA 1. A aderência dos produtos de trabalho aos padrões, procedimentos e requisitos aplicáveis é avaliada objetivamente, antes dos produtos serem entregues e em marcos predefinidos ao longo do ciclo de vida do projeto;
 * GQA 2. A aderência dos processos executados às descrições de processo, padrões e procedimentos é avaliada objetivamente;
