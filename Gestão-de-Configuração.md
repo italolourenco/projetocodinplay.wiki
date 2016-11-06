@@ -20,7 +20,13 @@ O processo de mudança tem início com a atividade de necessidade de mudança qu
 
 ## Gerenciamento de versões
 
-Manter o acompanhamento de várias versões  de componentes do sistema e assegurar que as mudanças nos componentes, realizadas por diferentes membros do time de desenvolvedores, não interferem uma nas outras. Utilizando a ferramenta GitHub integrada com o Slack.
+Manter o acompanhamento de várias versões  de componentes do sistema e assegurar que as mudanças nos componentes, realizadas por diferentes membros do time de desenvolvedores, não interferem uma nas outras.
+
+### Politica de Gestão de Código
+
+A equipe de desenvolvimento do projeto Codinplay e composta por duas pessoas com um alto nível de comunicação e dinâmica de trabalho. Por tanto, optamos por realizar o controle do código através do Forking em conjunto com o Pull Request. Assim cada contribuidor terá o seu repositório através do Forking e as alterações serão integradas usando o Pull Request.
+
+Vamos utilizar a ferramenta slack para que toda a comunuicação de desenvolvimento esteja centralizada em apenas um canal. No slack integramos o Travis, GitHub, Sonar e Taiga.
 
 ## Verificação da Integridade do Sistema
 
