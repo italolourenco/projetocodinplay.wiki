@@ -13,6 +13,7 @@ A MPS.BR define algumas métricas de qualidade para o nível F e os resultados e
 
 Assim, para atingir os resultados esperados para gestão de qualidade da MPS.BR alguns padrões foram definidos:
 
+ * Para o código, vamos utilizar alguns padrões de projeto para o JAVA. Também utilizaremos o **Sonar** para analisar o resultado de cada novo push para o GitHub e de acordo com o resultado será avaliada a necessidade de refatoração do código. Tambem foi defino a utilização do BDD durante o desenvolvimento do projeto.
 
 ###Desenvolvimento orientado a comportamento (BDD) com Cucumber
 
