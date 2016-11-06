@@ -52,5 +52,6 @@ Utilizando a matriz de rastreabilidade, podemos compreender todo o impacto das m
 
 ### Mapa de Histórias
 
+Com o mapa de histórias podemos descrever a relação de precedência entra as histórias de usuário, assim fica mais claro e objetivo analisar qual história deve ser executada antes da outra facilitando o planejamento do projeto. A figura abaixo apresenta o Mapa de Histórias do projeto Codinplay, a seta indica a relação de dependência entre as histórias de usuário. Por exemplo, a história "RQ - 012 - Atualizar Perfil" só poderá ser executada depois que a historia "RF - 001 - Cadastro de usuário" for concluída. 
 ![](http://image.prntscr.com/image/b36e4752760e4e3b9ea4de83c96b8e08.png)
 
