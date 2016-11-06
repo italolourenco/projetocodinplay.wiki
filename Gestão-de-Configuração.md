@@ -24,9 +24,9 @@ Manter o acompanhamento de várias versões  de componentes do sistema e assegur
 
 ### Politica de Gestão de Código
 
-A equipe de desenvolvimento do projeto Codinplay e composta por duas pessoas com um alto nível de comunicação e dinâmica de trabalho. Por tanto, optamos por realizar o controle do código através do Forking em conjunto com o Pull Request. Assim cada contribuidor terá o seu repositório através do Forking e as alterações serão integradas usando o Pull Request.
+A equipe de desenvolvimento do projeto Codinplay e composta por duas pessoas com um alto nível de comunicação e dinâmica de trabalho. Por tanto, optamos por realizar o controle do código através do **Forking** em conjunto com o **Pull Request**. Assim cada contribuidor terá o seu repositório através do Forking e as alterações serão integradas usando o Pull Request.
 
-Vamos utilizar a ferramenta slack para que toda a comunuicação de desenvolvimento esteja centralizada em apenas um canal. No slack integramos o Travis, GitHub, Sonar e Taiga.
+Vamos utilizar a ferramenta **Slack** para que toda a comunicação de desenvolvimento esteja centralizada em apenas um canal. No Slack integramos o **Travis**, **GitHub**, **Sonar** e **Taiga**.
 
 ## Verificação da Integridade do Sistema
 
