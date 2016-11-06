@@ -49,3 +49,8 @@ Para exemplificar o domínio do problema, vamos utilizar o diagrama de classes. 
 Utilizando a matriz de rastreabilidade, podemos compreender todo o impacto das mudanças e alterações no projeto e com isso podemos tomar decisões corretas, por já possuir uma análise de impacto completa e confiável. Com a matriz, facilmente conseguimos identificar quantos e quais requisitos são afetados por qualquer alteração no sistema, e assim tornamos nossa avaliação de impacto muito mais eficaz.
 
 ![](http://image.prntscr.com/image/96f4e68235d64a5186a5290ce7758044.png)
+
+### Mapa de Histórias
+
+![](http://image.prntscr.com/image/b36e4752760e4e3b9ea4de83c96b8e08.png)
+
