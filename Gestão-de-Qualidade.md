@@ -26,6 +26,8 @@ Na figura abaixo, temos um exemplo de BDD para validar o RQ001
 
 ![](http://image.prntscr.com/image/1cfac2c44d5044f682027b20e1a06823.png)
 
+[Imagem Ampliada](http://image.prntscr.com/image/1cfac2c44d5044f682027b20e1a06823.png)
+
 Assim, com a definição do processo de gerenciamento de qualidade estamos atingindo os seguintes resultados esperados pela gerência de qualidade da MPS-BR. Que tem como o propósito do processo Garantia da Qualidade é assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos.
 * GQA 1. A aderência dos produtos de trabalho aos padrões, procedimentos e requisitos aplicáveis é avaliada objetivamente, antes dos produtos serem entregues e em marcos predefinidos ao longo do ciclo de vida do projeto;
 * GQA 2. A aderência dos processos executados às descrições de processo, padrões e procedimentos é avaliada objetivamente;
