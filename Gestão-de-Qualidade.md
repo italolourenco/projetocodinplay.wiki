@@ -40,5 +40,9 @@ Na figura abaixo, temos um exemplo de BDD para validar o RQ001 - "Cadastro de Us
 
 [Imagem Ampliada](http://image.prntscr.com/image/1cfac2c44d5044f682027b20e1a06823.png)
 
-Assim, com a definição do processo de gerenciamento de qualidade estamos atingindo os seguintes resultados esperados pela gerência de qualidade da MPS-BR. Que tem como o propósito do processo Garantia da Qualidade é assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos.
 
+* Para os problemas e não conformidades, será utilizado o *Travis* para analisar as alterações de cada novo pull e ele só permitira que uma atualização seja integrada ao projeto se estiver correta.
+
+* A revisão e inspeção sera realizada na reunião de Sprint, assim cada integrante da equipe explica para o outro o que foi feito. Assim um membro pode inspecionar o código do outro a procura de erros, bugs ou não conformidades.
+
+Assim, com a definição do processo de gerenciamento de qualidade estamos atingindo os seguintes resultados esperados pela gerência de qualidade da MPS-BR. Que tem como o propósito do processo Garantia da Qualidade é assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos.
