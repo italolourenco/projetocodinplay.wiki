@@ -2,7 +2,7 @@
 ***
 ## Project Model Canvas
 
-![](http://image.prntscr.com/image/510c0c390e4545128f8faccdcf0e39c7.png)
+![](http://image.prntscr.com/image/c4ae374818f84f208e88e1d707e0f182.png)
 
 [Imagem ampliada](https://drive.google.com/open?id=0B5pVtgbEnKQDZTlhMG9kdFJpb2c)
 
