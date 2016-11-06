@@ -31,7 +31,7 @@ A arquitetura em camadas foi escolhida pela capacidade que ela oferece em dividi
 
 **Padrão Singleton:** Esse padrão tem como objetivo criar apenas uma única instância do seu próprio tipo. Ele será utilizado junto com o padrão Front Controller para que existe apenas uma fachada para o processamento de requisições
 
-## Telas do sistema
+**Padrão MVC:** O MVC é um padrão arquitetural que existe para facilitar a manutenção, a adição de funcionalidades e testabilidade da aplicação. Com ele vamos separar a logica de negócios (Model) da interface com o usuário(View) e o fluxo da aplicação (Control).
 
 ### Tela 01 - Acesso ao site / Login
 
