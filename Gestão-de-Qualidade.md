@@ -22,7 +22,7 @@ Seguimos os passos do Cucumber que são:
 
 ### Exemplo BDD
 
-Na figura abaixo, temos um exemplo de BDD para validar o RQ001
+Na figura abaixo, temos um exemplo de BDD para validar o RQ001 - "Cadastro de Usuário"
 
 ![](http://image.prntscr.com/image/1cfac2c44d5044f682027b20e1a06823.png)
 
